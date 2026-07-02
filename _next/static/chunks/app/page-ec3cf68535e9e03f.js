@@ -187,7 +187,7 @@
                       ],
                       body: [
                         {
-                          text: "Head to Uniswap on Robinhood Chain and swap ETH for $BRODIE.",
+                          text: "Head to Uniswap on Robinhood Chain and swap ETH for $HOODRAT.",
                         },
                       ],
                     },
