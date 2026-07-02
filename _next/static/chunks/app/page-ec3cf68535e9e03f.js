@@ -163,31 +163,31 @@
                   [
                     {
                       heading: [
-                        { text: "Hidden Gem ", type: "heading2" },
+                        { text: "Get a Wallet ", type: "heading2" },
                       ],
                       body: [
                         {
-                          text: "Mystery's best friend and Toki's master 🏆Legends like you recognize the narrative and thus potential early enough 🥂 be a part of it, mass adoption incoming, it's simple math 🚀",
+                          text: "Download MetaMask or Rabby and add Robinhood Chain (Chain ID: 4663).",
                         },
                       ],
                     },
                     {
                       heading: [
-                        { text: "Personality", type: "heading2" },
+                        { text: "Bridge ETH", type: "heading2" },
                       ],
                       body: [
                         {
-                          text: "Hoodrat loves playing video games and hanging out in his cave. He’s the wild card of the group, often leading the characters into unpredictable situations. Despite his mischievous nature, he’s a loyal companion, always sticking with the group through the many fantastical challenges they face.",
+                          text: "Bridge ETH to Robinhood Chain via the official Arbitrum bridge or supported routes.",
                         },
                       ],
                     },
                     {
                       heading: [
-                        { text: "Biography", type: "heading2" },
+                        { text: "Swap on Uniswap", type: "heading2" },
                       ],
                       body: [
                         {
-                          text: "Hoodrat is playing video games in his cave when he's suddenly startled by Mystery, who enters unannounced, guided by Toki. After the surprise, the two shake hands, and the group, along with Wat, sets off for a ride. Later, they head to the beach for a swim, follow a mountain trail, and watch the sunset together.",
+                          text: "Head to Uniswap on Robinhood Chain and swap ETH for $BRODIE.",
                         },
                       ],
                     },
@@ -944,7 +944,7 @@
                           children: [
                             (0, n.jsx)(u, {
                               buttonLink: {
-                                url: "https://app.uniswap.org/swap?chain=mainnet&outputChain=robinhood&inputCurrency=NATIVE&outputCurrency=0xComingSoon",
+                                url: "https://app.uniswap.org/swap?chain=mainnet&outputChain=robinhood&inputCurrency=NATIVE&outputCurrency=0x59fc5da68be136907a3a58d145a3370db365c160",
                                 target: "_blank",
                               },
                               buttonText: "Buy Now",
