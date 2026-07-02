@@ -944,7 +944,7 @@
                           children: [
                             (0, n.jsx)(u, {
                               buttonLink: {
-                                url: "https://app.uniswap.org/swap?chain=mainnet&outputChain=robinhood&inputCurrency=NATIVE&outputCurrency=0x59fc5da68be136907a3a58d145a3370db365c160",
+                                url: "https://app.uniswap.org/swap?chain=robinhood&inputCurrency=NATIVE&outputCurrency=0x59fc5da68be136907a3a58d145a3370db365c160",
                                 target: "_blank",
                               },
                               buttonText: "Buy Now",

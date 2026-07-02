@@ -1142,7 +1142,7 @@
                 "hero-social relative z-20 flex items-center gap-4 rounded-full bg-white/10 p-1 backdrop-blur-xl",
               children: [
                 (0, n.jsxs)("a", {
-                  href: "https://app.uniswap.org/swap?chain=mainnet&outputChain=robinhood&inputCurrency=NATIVE&outputCurrency=0x59fc5da68be136907a3a58d145a3370db365c160",
+                  href: "https://app.uniswap.org/swap?chain=robinhood&inputCurrency=NATIVE&outputCurrency=0x59fc5da68be136907a3a58d145a3370db365c160",
                   target: "_blank",
                   rel: "noopener noreferrer",
                   className:
